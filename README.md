@@ -1,3 +1,6 @@
+*Read this article in English: [Authorized author's translation](README.en.md)*
+
+---
 # Физическая детерминация единицы измерения процентной ставки (на русском языке)
 
 ## ВВЕДЕНИЕ И ФОРМУЛИРОВКА РЕЗУЛЬТАТОВ
