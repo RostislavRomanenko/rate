@@ -24,3 +24,15 @@ Before submitting a Pull Request (PR) or opening an Issue, you must accept the c
 ## 📜 Licensing & Attribution
 
 By contributing to this repository, you agree that your contributions will be licensed under the project's **MIT License**. Your name will be added to the contributors' list, but the core priority of the conceptual redefinition remains with the original author.
+
+---
+
+## 👥 Project Contributors
+
+The core conceptual redefinition, mathematical framework, and dimensional proofs are the intellectual property of the founder. Subsequent contributors are appended below upon successful peer-review and PR merger.
+
+| Username / Name | Role | Primary Contributions |
+| :--- | :--- | :--- |
+| **RostislavRomanenko** | **Founder & Lead Author** | Core hypothesis, dimensional root proof ($1^{\frac{1}{\text{year}}}$), recurrence balance equations, invariant limit function $S_n(z)$, and formulation of the mixed semi-compounding regime ($z=1/2$). |
+| _@ContributorUsername_ | _Research Partner_ | _[Reserved for future extensions: e.g., matrix analysis, empirical validation, or Python visualization scripts]_ |
+| _@ReviewerUsername_ | _Scientific Auditor_ | _[Reserved for cross-disciplinary peer-review and dimension verification]_ |
